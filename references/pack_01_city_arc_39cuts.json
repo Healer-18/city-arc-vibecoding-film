@@ -1,0 +1,420 @@
+{
+  "pack": "pack_01_city_arc_39cuts",
+  "version": 1,
+  "spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "total_frames": 604,
+    "duration_s": 20.133,
+    "cuts": 39,
+    "arc": {
+      "cx": 960,
+      "cy": 2660,
+      "R": 2200,
+      "y_apex": 460,
+      "R_en": 2258
+    },
+    "dynamic_core_slots": 24,
+    "dynamic_total": 26,
+    "static_flash_slots": 13,
+    "static_flash_frames": "6-13"
+  },
+  "gates": {
+    "gate1": "39镜红线基准总览，凹拱/撞字打回",
+    "gate2": "多点抽帧选clipOffset躲黑边印章",
+    "gate3": "ffprobe总帧数双流+motionDiff动态>0.15静帧<=0.05"
+  },
+  "cuts": [
+    {
+      "cut": 1,
+      "type": "dynamic_opening",
+      "slot": "opening_drum",
+      "placeholder": "{{opening_drum_01}}",
+      "note": "鼓面动态击打震动，第一声鼓出片名",
+      "frames": 30,
+      "start_frame": 0,
+      "duration_s": 1.0
+    },
+    {
+      "cut": 2,
+      "type": "dynamic_core",
+      "slot": "heritage",
+      "placeholder": "{{heritage_02}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 30,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 3,
+      "type": "static_flash",
+      "slot": "landmark",
+      "placeholder": "{{landmark_03}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 46,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 4,
+      "type": "dynamic_core",
+      "slot": "food",
+      "placeholder": "{{food_04}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 55,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 5,
+      "type": "static_flash",
+      "slot": "craft",
+      "placeholder": "{{craft_05}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 71,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 6,
+      "type": "dynamic_core",
+      "slot": "cross_media_blueprint",
+      "placeholder": "{{cross_media_blueprint_06}}",
+      "note": "普鲁士蓝晒，高耸塔尖改split双栏",
+      "frames": 22,
+      "start_frame": 80,
+      "duration_s": 0.733
+    },
+    {
+      "cut": 7,
+      "type": "dynamic_core",
+      "slot": "nature",
+      "placeholder": "{{nature_07}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 102,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 8,
+      "type": "static_flash",
+      "slot": "food",
+      "placeholder": "{{food_08}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 118,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 9,
+      "type": "dynamic_core",
+      "slot": "heritage",
+      "placeholder": "{{heritage_09}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 127,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 10,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_10}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 143,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 11,
+      "type": "static_flash",
+      "slot": "food",
+      "placeholder": "{{food_11}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 159,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 12,
+      "type": "dynamic_core",
+      "slot": "heritage",
+      "placeholder": "{{heritage_12}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 168,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 13,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_13}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 184,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 14,
+      "type": "static_flash",
+      "slot": "food",
+      "placeholder": "{{food_14}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 200,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 15,
+      "type": "dynamic_core",
+      "slot": "craft",
+      "placeholder": "{{craft_15}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 209,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 16,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_16}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 225,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 17,
+      "type": "static_flash",
+      "slot": "nature",
+      "placeholder": "{{nature_17}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 241,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 18,
+      "type": "dynamic_core",
+      "slot": "food",
+      "placeholder": "{{food_18}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 250,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 19,
+      "type": "dynamic_core",
+      "slot": "heritage",
+      "placeholder": "{{heritage_19}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 16,
+      "start_frame": 266,
+      "duration_s": 0.533
+    },
+    {
+      "cut": 20,
+      "type": "static_flash",
+      "slot": "landmark",
+      "placeholder": "{{landmark_20}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 282,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 21,
+      "type": "dynamic_core",
+      "slot": "food",
+      "placeholder": "{{food_21}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 291,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 22,
+      "type": "static_flash",
+      "slot": "heritage",
+      "placeholder": "{{heritage_22}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 308,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 23,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_23}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 317,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 24,
+      "type": "dynamic_core",
+      "slot": "cross_media_ink",
+      "placeholder": "{{cross_media_ink_24}}",
+      "note": "纯净无印章水墨画",
+      "frames": 22,
+      "start_frame": 334,
+      "duration_s": 0.733
+    },
+    {
+      "cut": 25,
+      "type": "static_flash",
+      "slot": "craft",
+      "placeholder": "{{craft_25}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 356,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 26,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_26}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 365,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 27,
+      "type": "dynamic_core",
+      "slot": "cross_media_papercut",
+      "placeholder": "{{cross_media_papercut_27}}",
+      "note": "传统剪纸团扇拼贴",
+      "frames": 22,
+      "start_frame": 382,
+      "duration_s": 0.733
+    },
+    {
+      "cut": 28,
+      "type": "dynamic_core",
+      "slot": "food",
+      "placeholder": "{{food_28}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 404,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 29,
+      "type": "static_flash",
+      "slot": "heritage",
+      "placeholder": "{{heritage_29}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 421,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 30,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_30}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 430,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 31,
+      "type": "static_flash",
+      "slot": "food",
+      "placeholder": "{{food_31}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 447,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 32,
+      "type": "dynamic_core",
+      "slot": "heritage",
+      "placeholder": "{{heritage_32}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 456,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 33,
+      "type": "dynamic_core",
+      "slot": "landmark",
+      "placeholder": "{{landmark_33}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 473,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 34,
+      "type": "static_flash",
+      "slot": "food",
+      "placeholder": "{{food_34}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 490,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 35,
+      "type": "dynamic_core",
+      "slot": "craft",
+      "placeholder": "{{craft_35}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 499,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 36,
+      "type": "static_flash",
+      "slot": "landmark",
+      "placeholder": "{{landmark_36}}",
+      "note": "高锐度静帧闪切",
+      "frames": 9,
+      "start_frame": 516,
+      "duration_s": 0.3
+    },
+    {
+      "cut": 37,
+      "type": "dynamic_core",
+      "slot": "nature",
+      "placeholder": "{{nature_37}}",
+      "note": "真动态核心位，固定机位主体内动态",
+      "frames": 17,
+      "start_frame": 525,
+      "duration_s": 0.567
+    },
+    {
+      "cut": 38,
+      "type": "dynamic_core",
+      "slot": "sunrise_climax",
+      "placeholder": "{{sunrise_climax_38}}",
+      "note": "满屏日出高潮",
+      "frames": 32,
+      "start_frame": 542,
+      "duration_s": 1.067
+    },
+    {
+      "cut": 39,
+      "type": "dynamic_ending",
+      "slot": "ending_title",
+      "placeholder": "{{ending_title_39}}",
+      "note": "城市名定版+标语",
+      "frames": 30,
+      "start_frame": 574,
+      "duration_s": 1.0
+    }
+  ]
+}
