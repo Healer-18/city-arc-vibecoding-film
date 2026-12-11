@@ -33,7 +33,7 @@ scripts/scaffold_city_film.mjs        # 一键建新城市项目
 ## 快速开始
 
 ```bash
-node scripts/scaffold_city_film.mjs <城市名>
+node scripts/scaffold_city_film.mjs --city jiangxi --dir ./jiangxi-film
 ```
 
 换城市时套 pack_01 换槽位，先出底图过闸门 1；刷到新爆款，拆解后扩 pack_02。
